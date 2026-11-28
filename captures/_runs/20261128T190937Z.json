@@ -1,0 +1,42 @@
+{
+ "github_run_id": "46179597489",
+ "github_run_url": "https://github.com/ilupu/mol-witness/actions/runs/46179597489",
+ "finished_at_utc": "2026-11-28T19:09:37.024221+00:00",
+ "targets": {
+  "8967": {
+   "label": "2026-11-26",
+   "reasons": [
+    "fara-pv",
+    "fara-hcl",
+    "0 hcl < 29 phcl"
+   ]
+  },
+  "8909": {
+   "label": "2026-11-13",
+   "reasons": [
+    "4 hcl < 5 phcl"
+   ]
+  },
+  "8872": {
+   "label": "2026-10-29",
+   "reasons": [
+    "25 hcl < 30 phcl"
+   ]
+  },
+  "8631": {
+   "label": "2026-07-30",
+   "reasons": [
+    "15 hcl < 16 phcl"
+   ]
+  }
+ },
+ "captured": [
+  "captures/sedinta-8967-2026-11-26/20261128T190904Z.jpg",
+  "captures/sedinta-8909-2026-11-13/20261128T190911Z.jpg",
+  "captures/sedinta-8872-2026-10-29/20261128T190916Z.jpg",
+  "captures/sedinta-8631-2026-07-30/20261128T190921Z.jpg",
+  "captures/lista-hotarari/20261128T190926Z.jpg",
+  "captures/lista-dispozitii/20261128T190932Z.jpg"
+ ],
+ "failed": {}
+}

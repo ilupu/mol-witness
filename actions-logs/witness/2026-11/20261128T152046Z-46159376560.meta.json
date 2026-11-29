@@ -1,0 +1,94 @@
+{
+ "run_id": 46159376560,
+ "run_number": 313,
+ "run_attempt": 1,
+ "workflow": "MOL witness",
+ "workflow_path": ".github/workflows/witness.yml",
+ "event": "schedule",
+ "status": "completed",
+ "conclusion": "success",
+ "actor": "ilupu",
+ "head_branch": "main",
+ "head_sha": "46ddcbb2e298a9336b7593d3f9ec07e1f8b55877",
+ "created_at": "2026-11-28T15:20:46Z",
+ "run_started_at": "2026-11-28T15:20:46Z",
+ "updated_at": "2026-11-28T15:22:03Z",
+ "html_url": "https://github.com/ilupu/mol-witness/actions/runs/46159376560",
+ "jobs": [
+  {
+   "id": 141023022211,
+   "name": "witness",
+   "run_attempt": 1,
+   "status": "completed",
+   "conclusion": "success",
+   "started_at": "2026-11-28T15:20:49Z",
+   "completed_at": "2026-11-28T15:22:03Z",
+   "runner_name": "GitHub Actions 1000004010",
+   "html_url": "https://github.com/ilupu/mol-witness/actions/runs/46159376560/job/141023022211",
+   "steps": [
+    {
+     "number": 1,
+     "name": "Set up job",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-11-28T15:20:50Z",
+     "completed_at": "2026-11-28T15:20:50Z"
+    },
+    {
+     "number": 2,
+     "name": "Run actions/checkout@v4",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-11-28T15:20:50Z",
+     "completed_at": "2026-11-28T15:20:57Z"
+    },
+    {
+     "number": 3,
+     "name": "Run actions/setup-python@v5",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-11-28T15:20:57Z",
+     "completed_at": "2026-11-28T15:20:57Z"
+    },
+    {
+     "number": 4,
+     "name": "Run python witness.py",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-11-28T15:20:57Z",
+     "completed_at": "2026-11-28T15:22:00Z"
+    },
+    {
+     "number": 7,
+     "name": "Post Run actions/setup-python@v5",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-11-28T15:22:00Z",
+     "completed_at": "2026-11-28T15:22:01Z"
+    },
+    {
+     "number": 8,
+     "name": "Post Run actions/checkout@v4",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-11-28T15:22:01Z",
+     "completed_at": "2026-11-28T15:22:01Z"
+    },
+    {
+     "number": 9,
+     "name": "Complete job",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-11-28T15:22:01Z",
+     "completed_at": "2026-11-28T15:22:01Z"
+    }
+   ],
+   "log": "actions-logs/witness/2026-11/20261128T152046Z-46159376560.witness.log",
+   "log_sha256": "883e4437a7691f8f6a7d0bdb12c2b539b2c393c8f8d4fe7543b7155b2e8b75bf",
+   "log_bytes": 17095
+  }
+ ],
+ "archived_at_utc": "2026-11-29T02:45:44.796701+00:00",
+ "archived_by_run_id": "46217222960",
+ "archived_by_run_url": "https://github.com/ilupu/mol-witness/actions/runs/46217222960"
+}

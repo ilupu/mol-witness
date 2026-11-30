@@ -1,0 +1,21 @@
+{
+ "name": "lista-dispozitii",
+ "url": "https://miroslava.cityon.ro/MonitorulOficialLocal/DispozitiileAutoritatiiExecutive",
+ "captured_at_utc": "2026-11-30T19:10:44.815718+00:00",
+ "http_status": 200,
+ "page_title": "Dispozițiile autorității executive / CityOn",
+ "reasons": [
+  "pagina"
+ ],
+ "overlay_text": "MOL witness  2026-11-30 19:10:44 UTC\nhttps://miroslava.cityon.ro/MonitorulOficialLocal/DispozitiileAutoritatiiExecutive\nrun https://github.com/ilupu/mol-witness/actions/runs/46492150200  motiv: pagina",
+ "viewport": [
+  1280,
+  900
+ ],
+ "format": "jpeg",
+ "sha256": "f0a36b7ab99120705e1c0449918e4f25a8721dda852daaf542634f5804a0fdfd",
+ "bytes": 188920,
+ "browser": "chromium/playwright",
+ "github_run_id": "46492150200",
+ "github_run_url": "https://github.com/ilupu/mol-witness/actions/runs/46492150200"
+}

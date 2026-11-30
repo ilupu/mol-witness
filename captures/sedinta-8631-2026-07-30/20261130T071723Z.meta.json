@@ -1,0 +1,21 @@
+{
+ "name": "sedinta-8631-2026-07-30",
+ "url": "https://miroslava.cityon.ro/MonitorulOficialLocal/Sedinta/8631",
+ "captured_at_utc": "2026-11-30T07:17:23.248687+00:00",
+ "http_status": 200,
+ "page_title": "Ședința / CityOn",
+ "reasons": [
+  "15 hcl < 16 phcl"
+ ],
+ "overlay_text": "MOL witness  2026-11-30 07:17:23 UTC\nhttps://miroslava.cityon.ro/MonitorulOficialLocal/Sedinta/8631\nrun https://github.com/ilupu/mol-witness/actions/runs/46372464656  motiv: 15 hcl < 16 phcl",
+ "viewport": [
+  1280,
+  900
+ ],
+ "format": "jpeg",
+ "sha256": "3821d8b3fb1d181760842ccc76f6f9135e7730e0aa5b7987b4e8e343e1954a94",
+ "bytes": 229688,
+ "browser": "chromium/playwright",
+ "github_run_id": "46372464656",
+ "github_run_url": "https://github.com/ilupu/mol-witness/actions/runs/46372464656"
+}

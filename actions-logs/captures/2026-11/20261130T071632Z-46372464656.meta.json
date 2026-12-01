@@ -1,0 +1,174 @@
+{
+ "run_id": 46372464656,
+ "run_number": 130,
+ "run_attempt": 1,
+ "workflow": "MOL captures",
+ "workflow_path": ".github/workflows/captures.yml",
+ "event": "schedule",
+ "status": "completed",
+ "conclusion": "success",
+ "actor": "ilupu",
+ "head_branch": "main",
+ "head_sha": "32080c262557ca9ea6ad90319746534d588707cb",
+ "created_at": "2026-11-30T07:16:32Z",
+ "run_started_at": "2026-11-30T07:16:32Z",
+ "updated_at": "2026-11-30T07:17:43Z",
+ "html_url": "https://github.com/ilupu/mol-witness/actions/runs/46372464656",
+ "jobs": [
+  {
+   "id": 141692233706,
+   "name": "gate",
+   "run_attempt": 1,
+   "status": "completed",
+   "conclusion": "success",
+   "started_at": "2026-11-30T07:16:35Z",
+   "completed_at": "2026-11-30T07:16:39Z",
+   "runner_name": "GitHub Actions 1000004042",
+   "html_url": "https://github.com/ilupu/mol-witness/actions/runs/46372464656/job/141692233706",
+   "steps": [
+    {
+     "number": 1,
+     "name": "Set up job",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-11-30T07:16:36Z",
+     "completed_at": "2026-11-30T07:16:36Z"
+    },
+    {
+     "number": 2,
+     "name": "Run if [ \"schedule\" != \"schedule\" ]; then",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-11-30T07:16:36Z",
+     "completed_at": "2026-11-30T07:16:36Z"
+    },
+    {
+     "number": 3,
+     "name": "Complete job",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-11-30T07:16:36Z",
+     "completed_at": "2026-11-30T07:16:36Z"
+    }
+   ],
+   "log": "actions-logs/captures/2026-11/20261130T071632Z-46372464656.gate.log",
+   "log_sha256": "e12952a7fc3713da8e8713898c174d414b6f73147b5cb2f30427488ebd24a601",
+   "log_bytes": 2798
+  },
+  {
+   "id": 141692283474,
+   "name": "captures",
+   "run_attempt": 1,
+   "status": "completed",
+   "conclusion": "success",
+   "started_at": "2026-11-30T07:16:42Z",
+   "completed_at": "2026-11-30T07:17:43Z",
+   "runner_name": "GitHub Actions 1000004043",
+   "html_url": "https://github.com/ilupu/mol-witness/actions/runs/46372464656/job/141692283474",
+   "steps": [
+    {
+     "number": 1,
+     "name": "Set up job",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-11-30T07:16:42Z",
+     "completed_at": "2026-11-30T07:16:43Z"
+    },
+    {
+     "number": 2,
+     "name": "Run actions/checkout@v4",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-11-30T07:16:43Z",
+     "completed_at": "2026-11-30T07:16:50Z"
+    },
+    {
+     "number": 3,
+     "name": "Run actions/setup-python@v5",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-11-30T07:16:50Z",
+     "completed_at": "2026-11-30T07:16:51Z"
+    },
+    {
+     "number": 4,
+     "name": "Run pip install -r requirements-capture.txt",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-11-30T07:16:51Z",
+     "completed_at": "2026-11-30T07:16:53Z"
+    },
+    {
+     "number": 5,
+     "name": "Cache Chromium",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-11-30T07:16:53Z",
+     "completed_at": "2026-11-30T07:16:56Z"
+    },
+    {
+     "number": 6,
+     "name": "Run playwright install --with-deps chromium",
+     "status": "completed",
+     "conclusion": "skipped",
+     "started_at": "2026-11-30T07:16:56Z",
+     "completed_at": "2026-11-30T07:16:56Z"
+    },
+    {
+     "number": 7,
+     "name": "Run playwright install-deps chromium",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-11-30T07:16:56Z",
+     "completed_at": "2026-11-30T07:17:04Z"
+    },
+    {
+     "number": 8,
+     "name": "Run python capture.py",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-11-30T07:17:04Z",
+     "completed_at": "2026-11-30T07:17:40Z"
+    },
+    {
+     "number": 14,
+     "name": "Post Cache Chromium",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-11-30T07:17:40Z",
+     "completed_at": "2026-11-30T07:17:40Z"
+    },
+    {
+     "number": 15,
+     "name": "Post Run actions/setup-python@v5",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-11-30T07:17:40Z",
+     "completed_at": "2026-11-30T07:17:41Z"
+    },
+    {
+     "number": 16,
+     "name": "Post Run actions/checkout@v4",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-11-30T07:17:41Z",
+     "completed_at": "2026-11-30T07:17:41Z"
+    },
+    {
+     "number": 17,
+     "name": "Complete job",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-11-30T07:17:41Z",
+     "completed_at": "2026-11-30T07:17:41Z"
+    }
+   ],
+   "log": "actions-logs/captures/2026-11/20261130T071632Z-46372464656.captures.log",
+   "log_sha256": "da6e64cc6671a04090d5724381d45dbad55475305af74e33329f577872321deb",
+   "log_bytes": 36441
+  }
+ ],
+ "archived_at_utc": "2026-12-01T02:53:27.958783+00:00",
+ "archived_by_run_id": "46564365004",
+ "archived_by_run_url": "https://github.com/ilupu/mol-witness/actions/runs/46564365004"
+}

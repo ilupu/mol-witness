@@ -1,0 +1,21 @@
+{
+ "name": "lista-hotarari",
+ "url": "https://miroslava.cityon.ro/MonitorulOficialLocal/HotararileAutoritatiiDeliberative",
+ "captured_at_utc": "2026-12-01T07:22:08.670934+00:00",
+ "http_status": 200,
+ "page_title": "Hotărârile autorității deliberative / CityOn",
+ "reasons": [
+  "pagina"
+ ],
+ "overlay_text": "MOL witness  2026-12-01 07:22:08 UTC\nhttps://miroslava.cityon.ro/MonitorulOficialLocal/HotararileAutoritatiiDeliberative\nrun https://github.com/ilupu/mol-witness/actions/runs/46597642960  motiv: pagina",
+ "viewport": [
+  1280,
+  900
+ ],
+ "format": "jpeg",
+ "sha256": "f30acc80d9e04ff54ec67bfd2a21b578be3634eb90b63f677d2de4d72e94ae16",
+ "bytes": 234536,
+ "browser": "chromium/playwright",
+ "github_run_id": "46597642960",
+ "github_run_url": "https://github.com/ilupu/mol-witness/actions/runs/46597642960"
+}

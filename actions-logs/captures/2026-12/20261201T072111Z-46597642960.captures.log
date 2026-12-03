@@ -1,0 +1,423 @@
+﻿2026-12-01T07:21:19.8891345Z Current runner version: '2.338.2'
+2026-12-01T07:21:19.8928429Z ##[group]Runner Image Provisioner
+2026-12-01T07:21:19.8929870Z Hosted Compute Agent
+2026-12-01T07:21:19.8930915Z Version: 20261111.635
+2026-12-01T07:21:19.8932366Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-01T07:21:19.8933668Z Build Date: 2026-11-11T01:49:01Z
+2026-12-01T07:21:19.8934962Z Worker ID: {1427ca3d-fa5d-4882-840a-4b9af9b8bf74}
+2026-12-01T07:21:19.8936296Z Region: eastus
+2026-12-01T07:21:19.8937239Z Cloud: Azure
+2026-12-01T07:21:19.8938374Z ##[endgroup]
+2026-12-01T07:21:19.8940866Z ##[group]Operating System
+2026-12-01T07:21:19.8942309Z Ubuntu
+2026-12-01T07:21:19.8943273Z 26.04.1
+2026-12-01T07:21:19.8944262Z LTS
+2026-12-01T07:21:19.8945212Z ##[endgroup]
+2026-12-01T07:21:19.8946170Z ##[group]Runner Image
+2026-12-01T07:21:19.8947354Z Image: ubuntu-26.04
+2026-12-01T07:21:19.8948366Z Version: 20261122.9.1
+2026-12-01T07:21:19.8950664Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261122.9/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-01T07:21:19.8953935Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261122.9
+2026-12-01T07:21:19.8955665Z ##[endgroup]
+2026-12-01T07:21:19.8957730Z ##[group]GITHUB_TOKEN Permissions
+2026-12-01T07:21:19.8960725Z Contents: write
+2026-12-01T07:21:19.8962125Z Metadata: read
+2026-12-01T07:21:19.8963142Z ##[endgroup]
+2026-12-01T07:21:19.8966336Z Secret source: Actions
+2026-12-01T07:21:19.8967962Z Cache mode: write
+2026-12-01T07:21:19.8969626Z Prepare workflow directory
+2026-12-01T07:21:19.9489169Z Prepare all required actions
+2026-12-01T07:21:19.9598825Z Getting action download info
+2026-12-01T07:21:20.2477867Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-01T07:21:20.4015719Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-12-01T07:21:20.4692437Z Download action repository 'actions/cache@v4' (SHA:0057852bfaa89a56745cba8c7296529d2fc39830)
+2026-12-01T07:21:20.6984792Z Complete job name: captures
+2026-12-01T07:21:20.7944859Z ##[group]Run actions/checkout@v4
+2026-12-01T07:21:20.7945887Z with:
+2026-12-01T07:21:20.7946406Z   repository: ilupu/mol-witness
+2026-12-01T07:21:20.7950567Z   token: ***
+2026-12-01T07:21:20.7951113Z   ssh-strict: true
+2026-12-01T07:21:20.7951608Z   ssh-user: git
+2026-12-01T07:21:20.7952299Z   persist-credentials: true
+2026-12-01T07:21:20.7952846Z   clean: true
+2026-12-01T07:21:20.7953332Z   sparse-checkout-cone-mode: true
+2026-12-01T07:21:20.7953902Z   fetch-depth: 1
+2026-12-01T07:21:20.7954380Z   fetch-tags: false
+2026-12-01T07:21:20.7954868Z   show-progress: true
+2026-12-01T07:21:20.7955354Z   lfs: false
+2026-12-01T07:21:20.7955829Z   submodules: false
+2026-12-01T07:21:20.7956338Z   set-safe-directory: true
+2026-12-01T07:21:20.7956892Z   allow-unsafe-pr-checkout: false
+2026-12-01T07:21:20.7957760Z ##[endgroup]
+2026-12-01T07:21:21.1229645Z Syncing repository: ilupu/mol-witness
+2026-12-01T07:21:21.1235360Z ##[group]Getting Git version info
+2026-12-01T07:21:21.1237067Z Working directory is '/home/runner/work/mol-witness/mol-witness'
+2026-12-01T07:21:21.1239380Z [command]/usr/bin/git version
+2026-12-01T07:21:21.1240833Z git version 2.56.1
+2026-12-01T07:21:21.1263662Z ##[endgroup]
+2026-12-01T07:21:21.1282670Z Temporarily overriding HOME='/home/runner/work/_temp/bc9ab34b-afe7-4e14-93c6-9df606dc9035' before making global git config changes
+2026-12-01T07:21:21.1296929Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-01T07:21:21.1299129Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mol-witness/mol-witness
+2026-12-01T07:21:21.1359943Z Deleting the contents of '/home/runner/work/mol-witness/mol-witness'
+2026-12-01T07:21:21.1365325Z ##[group]Initializing the repository
+2026-12-01T07:21:21.1370728Z [command]/usr/bin/git init /home/runner/work/mol-witness/mol-witness
+2026-12-01T07:21:21.1514449Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-01T07:21:21.1516498Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-01T07:21:21.1517593Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-01T07:21:21.1518478Z hint: call:
+2026-12-01T07:21:21.1518934Z hint:
+2026-12-01T07:21:21.1519541Z hint: 	git config --global init.defaultBranch <name>
+2026-12-01T07:21:21.1520239Z hint:
+2026-12-01T07:21:21.1520910Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-01T07:21:21.1522270Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-01T07:21:21.1523131Z hint:
+2026-12-01T07:21:21.1523608Z hint: 	git branch -m <name>
+2026-12-01T07:21:21.1524144Z hint:
+2026-12-01T07:21:21.1524842Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-01T07:21:21.1537915Z Initialized empty Git repository in /home/runner/work/mol-witness/mol-witness/.git/
+2026-12-01T07:21:21.1551696Z [command]/usr/bin/git remote add origin https://github.com/ilupu/mol-witness
+2026-12-01T07:21:21.1622573Z ##[endgroup]
+2026-12-01T07:21:21.1623904Z ##[group]Disabling automatic garbage collection
+2026-12-01T07:21:21.1625697Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-01T07:21:21.1665883Z ##[endgroup]
+2026-12-01T07:21:21.1667111Z ##[group]Setting up auth
+2026-12-01T07:21:21.1674304Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T07:21:21.1710959Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T07:21:21.2242015Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T07:21:21.2289200Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-01T07:21:21.2583936Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-01T07:21:21.2621629Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-01T07:21:21.2898453Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-01T07:21:21.2940911Z ##[endgroup]
+2026-12-01T07:21:21.2942618Z ##[group]Fetching the repository
+2026-12-01T07:21:21.2951297Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +651f410b4195a0e92f8351c0dad6f338c1a27bb3:refs/remotes/origin/main
+2026-12-01T07:21:26.9813253Z From https://github.com/ilupu/mol-witness
+2026-12-01T07:21:26.9815664Z  * [new ref]         651f410b4195a0e92f8351c0dad6f338c1a27bb3 -> origin/main
+2026-12-01T07:21:26.9819646Z ##[endgroup]
+2026-12-01T07:21:26.9820990Z ##[group]Determining the checkout info
+2026-12-01T07:21:26.9822774Z ##[endgroup]
+2026-12-01T07:21:26.9826608Z [command]/usr/bin/git sparse-checkout disable
+2026-12-01T07:21:26.9885667Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-01T07:21:26.9918129Z ##[group]Checking out the ref
+2026-12-01T07:21:26.9923313Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-01T07:21:27.8274004Z Switched to a new branch 'main'
+2026-12-01T07:21:27.8279504Z branch 'main' set up to track 'origin/main'.
+2026-12-01T07:21:27.8315453Z ##[endgroup]
+2026-12-01T07:21:27.8371196Z [command]/usr/bin/git log -1 --format=%H
+2026-12-01T07:21:27.8397525Z 651f410b4195a0e92f8351c0dad6f338c1a27bb3
+2026-12-01T07:21:27.8689544Z ##[group]Run actions/setup-python@v5
+2026-12-01T07:21:27.8689894Z with:
+2026-12-01T07:21:27.8690108Z   python-version: 3.12
+2026-12-01T07:21:27.8690340Z   cache: pip
+2026-12-01T07:21:27.8690592Z   cache-dependency-path: requirements-capture.txt
+2026-12-01T07:21:27.8690927Z   check-latest: false
+2026-12-01T07:21:27.8694042Z   token: ***
+2026-12-01T07:21:27.8694278Z   update-environment: true
+2026-12-01T07:21:27.8694542Z   allow-prereleases: false
+2026-12-01T07:21:27.8694784Z   freethreaded: false
+2026-12-01T07:21:27.8695009Z ##[endgroup]
+2026-12-01T07:21:28.0199180Z ##[group]Installed versions
+2026-12-01T07:21:28.0329077Z (node:2372) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-01T07:21:28.0329880Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-01T07:21:28.0330762Z Successfully set up CPython (3.12.16)
+2026-12-01T07:21:28.0331690Z ##[endgroup]
+2026-12-01T07:21:28.0756775Z [command]/opt/hostedtoolcache/Python/3.12.16/x64/bin/pip cache dir
+2026-12-01T07:21:28.4119537Z /home/runner/.cache/pip
+2026-12-01T07:21:28.5220692Z Cache hit for: setup-python-Linux-x64-26.04-Ubuntu-python-3.12.16-pip-fbcd700a3cfe0a11bb465c226b0f4d1de239634f2ae9d5f48e3fc17909fcff58
+2026-12-01T07:21:28.5345622Z (node:2372) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-01T07:21:28.8534604Z Received 49242992 of 49242992 (100.0%), 160.8 MBs/sec
+2026-12-01T07:21:28.8535262Z Cache Size: ~47 MB (49242992 B)
+2026-12-01T07:21:28.8562160Z [command]/usr/bin/tar -xf /home/runner/work/_temp/30e9e1aa-0b95-4c02-9fec-b7f7e3e0ca14/cache.tzst -P -C /home/runner/work/mol-witness/mol-witness --use-compress-program unzstd
+2026-12-01T07:21:28.9386944Z Cache restored successfully
+2026-12-01T07:21:28.9412444Z Cache restored from key: setup-python-Linux-x64-26.04-Ubuntu-python-3.12.16-pip-fbcd700a3cfe0a11bb465c226b0f4d1de239634f2ae9d5f48e3fc17909fcff58
+2026-12-01T07:21:28.9664317Z ##[group]Run pip install -r requirements-capture.txt
+2026-12-01T07:21:28.9664799Z [36;1mpip install -r requirements-capture.txt[0m
+2026-12-01T07:21:28.9706845Z shell: /usr/bin/bash -e {0}
+2026-12-01T07:21:28.9707141Z env:
+2026-12-01T07:21:28.9707429Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-01T07:21:28.9707951Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-01T07:21:28.9708406Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-01T07:21:28.9708814Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-01T07:21:28.9709235Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-01T07:21:28.9709650Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-01T07:21:28.9710001Z ##[endgroup]
+2026-12-01T07:21:29.6820767Z Collecting playwright==1.64.1 (from -r requirements-capture.txt (line 1))
+2026-12-01T07:21:29.6836153Z   Using cached playwright-1.64.1-py3-none-manylinux1_x86_64.whl.metadata (3.3 kB)
+2026-12-01T07:21:29.6956859Z Collecting pyee<15,>=13 (from playwright==1.64.1->-r requirements-capture.txt (line 1))
+2026-12-01T07:21:29.6968821Z   Using cached pyee-14.0.0-py3-none-any.whl.metadata (1.8 kB)
+2026-12-01T07:21:29.8477807Z Collecting greenlet<4.0.0,>=3.1.1 (from playwright==1.64.1->-r requirements-capture.txt (line 1))
+2026-12-01T07:21:29.8492323Z   Using cached greenlet-3.5.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (3.8 kB)
+2026-12-01T07:21:29.8648976Z Collecting typing-extensions (from pyee<15,>=13->playwright==1.64.1->-r requirements-capture.txt (line 1))
+2026-12-01T07:21:29.8660709Z   Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+2026-12-01T07:21:29.8689277Z Using cached playwright-1.64.1-py3-none-manylinux1_x86_64.whl (48.5 MB)
+2026-12-01T07:21:29.8878871Z Using cached greenlet-3.5.6-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (621 kB)
+2026-12-01T07:21:29.8892160Z Using cached pyee-14.0.0-py3-none-any.whl (15 kB)
+2026-12-01T07:21:29.8903619Z Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+2026-12-01T07:21:29.9942081Z Installing collected packages: typing-extensions, greenlet, pyee, playwright
+2026-12-01T07:21:30.8897815Z 
+2026-12-01T07:21:30.8909365Z Successfully installed greenlet-3.5.6 playwright-1.64.1 pyee-14.0.0 typing-extensions-4.16.0
+2026-12-01T07:21:31.0109920Z ##[group]Run actions/cache@v4
+2026-12-01T07:21:31.0110216Z with:
+2026-12-01T07:21:31.0110440Z   path: ~/.cache/ms-playwright
+2026-12-01T07:21:31.0110965Z   key: playwright-chromium-Linux-fbcd700a3cfe0a11bb465c226b0f4d1de239634f2ae9d5f48e3fc17909fcff58
+2026-12-01T07:21:31.0111517Z   enableCrossOsArchive: false
+2026-12-01T07:21:31.0111783Z   fail-on-cache-miss: false
+2026-12-01T07:21:31.0112608Z   lookup-only: false
+2026-12-01T07:21:31.0112841Z   save-always: false
+2026-12-01T07:21:31.0113049Z env:
+2026-12-01T07:21:31.0113323Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-01T07:21:31.0113780Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-01T07:21:31.0114239Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-01T07:21:31.0114645Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-01T07:21:31.0115058Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-01T07:21:31.0115519Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-01T07:21:31.0115862Z ##[endgroup]
+2026-12-01T07:21:31.1198841Z (node:2443) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-01T07:21:31.1199804Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-01T07:21:31.1903751Z Cache hit for: playwright-chromium-Linux-fbcd700a3cfe0a11bb465c226b0f4d1de239634f2ae9d5f48e3fc17909fcff58
+2026-12-01T07:21:31.2014520Z (node:2443) [DEP0169] DeprecationWarning: `url.parse()` behavior is not standardized and prone to errors that have security implications. Use the WHATWG URL API instead. CVEs are not issued for `url.parse()` vulnerabilities.
+2026-12-01T07:21:32.2501142Z Received 146800640 of 293399707 (50.0%), 139.7 MBs/sec
+2026-12-01T07:21:32.8681100Z Received 293399707 of 293399707 (100.0%), 172.7 MBs/sec
+2026-12-01T07:21:32.8684936Z Cache Size: ~280 MB (293399707 B)
+2026-12-01T07:21:32.8820129Z [command]/usr/bin/tar -xf /home/runner/work/_temp/2c69239a-0982-4c7b-98a0-4465f898761d/cache.tzst -P -C /home/runner/work/mol-witness/mol-witness --use-compress-program unzstd
+2026-12-01T07:21:34.0272414Z Cache restored successfully
+2026-12-01T07:21:34.0620779Z Cache restored from key: playwright-chromium-Linux-fbcd700a3cfe0a11bb465c226b0f4d1de239634f2ae9d5f48e3fc17909fcff58
+2026-12-01T07:21:34.0820424Z ##[group]Run playwright install-deps chromium
+2026-12-01T07:21:34.0820856Z [36;1mplaywright install-deps chromium[0m
+2026-12-01T07:21:34.0854837Z shell: /usr/bin/bash -e {0}
+2026-12-01T07:21:34.0855127Z env:
+2026-12-01T07:21:34.0855415Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-01T07:21:34.0855899Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-01T07:21:34.0856361Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-01T07:21:34.0856781Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-01T07:21:34.0857221Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-01T07:21:34.0857639Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-01T07:21:34.0857994Z ##[endgroup]
+2026-12-01T07:21:34.4547927Z Installing dependencies...
+2026-12-01T07:21:34.4615743Z Switching to root user to install dependencies...
+2026-12-01T07:21:34.5371134Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-12-01T07:21:34.5702508Z Hit:2 http://azure.archive.ubuntu.com/ubuntu resolute InRelease
+2026-12-01T07:21:34.5708751Z Get:6 https://packages.microsoft.com/ubuntu/26.04/prod resolute InRelease [3964 B]
+2026-12-01T07:21:34.5717424Z Get:3 http://azure.archive.ubuntu.com/ubuntu resolute-updates InRelease [137 kB]
+2026-12-01T07:21:34.5744113Z Get:4 http://azure.archive.ubuntu.com/ubuntu resolute-backports InRelease [137 kB]
+2026-12-01T07:21:34.5763205Z Get:5 http://azure.archive.ubuntu.com/ubuntu resolute-security InRelease [137 kB]
+2026-12-01T07:21:34.5989955Z Get:7 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main arm64 Packages [178 kB]
+2026-12-01T07:21:34.6263152Z Get:8 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 Packages [931 kB]
+2026-12-01T07:21:34.6282887Z Get:14 https://packages.microsoft.com/ubuntu/26.04/prod resolute/main amd64 Packages [192 kB]
+2026-12-01T07:21:34.6434453Z Get:9 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main Translation-en [206 kB]
+2026-12-01T07:21:34.6482787Z Get:10 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe amd64v3 Packages [403 kB]
+2026-12-01T07:21:34.6487759Z Get:11 http://azure.archive.ubuntu.com/ubuntu resolute-updates/universe Translation-en [127 kB]
+2026-12-01T07:21:34.6685917Z Get:12 http://azure.archive.ubuntu.com/ubuntu resolute-updates/restricted amd64v3 Packages [640 kB]
+2026-12-01T07:21:34.6725692Z Get:13 http://azure.archive.ubuntu.com/ubuntu resolute-updates/restricted Translation-en [132 kB]
+2026-12-01T07:21:34.6753145Z Get:15 http://azure.archive.ubuntu.com/ubuntu resolute-security/main amd64v3 Packages [768 kB]
+2026-12-01T07:21:34.6795173Z Get:16 http://azure.archive.ubuntu.com/ubuntu resolute-security/main Translation-en [167 kB]
+2026-12-01T07:21:34.6810807Z Get:17 http://azure.archive.ubuntu.com/ubuntu resolute-security/universe amd64v3 Packages [231 kB]
+2026-12-01T07:21:34.6834138Z Get:18 http://azure.archive.ubuntu.com/ubuntu resolute-security/universe Translation-en [75.0 kB]
+2026-12-01T07:21:34.7266757Z Get:19 http://azure.archive.ubuntu.com/ubuntu resolute-security/restricted amd64v3 Packages [618 kB]
+2026-12-01T07:21:34.7302561Z Get:20 http://azure.archive.ubuntu.com/ubuntu resolute-security/restricted Translation-en [128 kB]
+2026-12-01T07:21:38.1104933Z Fetched 5214 kB in 0s (12.3 MB/s)
+2026-12-01T07:21:38.8840544Z Reading package lists...
+2026-12-01T07:21:38.9120442Z Reading package lists...
+2026-12-01T07:21:39.0910620Z Building dependency tree...
+2026-12-01T07:21:39.0918264Z Reading state information...
+2026-12-01T07:21:39.1279608Z libatk-bridge2.0-0t64 is already the newest version (2.60.4-0ubuntu0.1).
+2026-12-01T07:21:39.1280540Z libatk-bridge2.0-0t64 set to manually installed.
+2026-12-01T07:21:39.1281441Z libatk1.0-0t64 is already the newest version (2.60.4-0ubuntu0.1).
+2026-12-01T07:21:39.1282430Z libatk1.0-0t64 set to manually installed.
+2026-12-01T07:21:39.1283193Z libatspi2.0-0t64 is already the newest version (2.60.4-0ubuntu0.1).
+2026-12-01T07:21:39.1284404Z libatspi2.0-0t64 set to manually installed.
+2026-12-01T07:21:39.1285092Z libcairo2 is already the newest version (1.18.4-3).
+2026-12-01T07:21:39.1285754Z libcairo2 set to manually installed.
+2026-12-01T07:21:39.1286298Z libcups2t64 is already the newest version (2.4.16-1ubuntu1.3).
+2026-12-01T07:21:39.1286772Z libcups2t64 set to manually installed.
+2026-12-01T07:21:39.1287220Z libdbus-1-3 is already the newest version (1.16.2-2ubuntu4).
+2026-12-01T07:21:39.1287684Z libdbus-1-3 set to manually installed.
+2026-12-01T07:21:39.1288103Z libdrm2 is already the newest version (2.4.131-1).
+2026-12-01T07:21:39.1288522Z libdrm2 set to manually installed.
+2026-12-01T07:21:39.1288955Z libgbm1 is already the newest version (26.0.8-1ubuntu0.3).
+2026-12-01T07:21:39.1289402Z libgbm1 set to manually installed.
+2026-12-01T07:21:39.1289857Z libglib2.0-0t64 is already the newest version (2.88.0-1ubuntu0.1).
+2026-12-01T07:21:39.1290360Z libglib2.0-0t64 set to manually installed.
+2026-12-01T07:21:39.1290845Z libnspr4 is already the newest version (2:4.38.2-1ubuntu1).
+2026-12-01T07:21:39.1291318Z libnspr4 set to manually installed.
+2026-12-01T07:21:39.1291750Z libnss3 is already the newest version (2:3.120-1ubuntu2.2).
+2026-12-01T07:21:39.1292366Z libnss3 set to manually installed.
+2026-12-01T07:21:39.1292712Z libpango-1.0-0 is already the newest version (1.57.0-1).
+2026-12-01T07:21:39.1293079Z libpango-1.0-0 set to manually installed.
+2026-12-01T07:21:39.1293447Z libx11-6 is already the newest version (2:1.8.13-1ubuntu0.1).
+2026-12-01T07:21:39.1293992Z libx11-6 set to manually installed.
+2026-12-01T07:21:39.1294319Z libxcb1 is already the newest version (1.17.0-2ubuntu1).
+2026-12-01T07:21:39.1294653Z libxcb1 set to manually installed.
+2026-12-01T07:21:39.1295001Z libxcomposite1 is already the newest version (1:0.4.6-1build1).
+2026-12-01T07:21:39.1295384Z libxcomposite1 set to manually installed.
+2026-12-01T07:21:39.1295719Z libxdamage1 is already the newest version (1:1.1.7-1).
+2026-12-01T07:21:39.1296055Z libxdamage1 set to manually installed.
+2026-12-01T07:21:39.1296391Z libxext6 is already the newest version (2:1.3.4-1build3).
+2026-12-01T07:21:39.1296729Z libxext6 set to manually installed.
+2026-12-01T07:21:39.1297057Z libxfixes3 is already the newest version (1:6.0.0-2build2).
+2026-12-01T07:21:39.1297403Z libxfixes3 set to manually installed.
+2026-12-01T07:21:39.1297726Z libxkbcommon0 is already the newest version (1.13.1-1).
+2026-12-01T07:21:39.1298069Z libxkbcommon0 set to manually installed.
+2026-12-01T07:21:39.1298406Z libxrandr2 is already the newest version (2:1.5.4-1build1).
+2026-12-01T07:21:39.1298760Z libxrandr2 set to manually installed.
+2026-12-01T07:21:39.1299093Z xvfb is already the newest version (2:21.1.22-1ubuntu1.3).
+2026-12-01T07:21:39.1299533Z fonts-noto-color-emoji is already the newest version (2.051-1build1).
+2026-12-01T07:21:39.1300009Z libfontconfig1 is already the newest version (2.17.1-3ubuntu1).
+2026-12-01T07:21:39.1300387Z libfontconfig1 set to manually installed.
+2026-12-01T07:21:39.1300779Z libfreetype6 is already the newest version (2.14.2+dfsg-1ubuntu0.2).
+2026-12-01T07:21:39.1301168Z libfreetype6 set to manually installed.
+2026-12-01T07:21:39.1301554Z fonts-liberation is already the newest version (1:2.1.5-3build1).
+2026-12-01T07:21:39.1302200Z fonts-liberation set to manually installed.
+2026-12-01T07:21:39.1906517Z Solving dependencies...
+2026-12-01T07:21:39.2872912Z The following additional packages will be installed:
+2026-12-01T07:21:39.2880458Z   libasound2-data xfonts-encodings xfonts-utils
+2026-12-01T07:21:39.2887620Z Recommended packages:
+2026-12-01T07:21:39.2888035Z   fonts-ipafont-mincho fonts-tlwg-loma
+2026-12-01T07:21:39.3139085Z The following NEW packages will be installed:
+2026-12-01T07:21:39.3139734Z   fonts-freefont-ttf fonts-ipafont-gothic fonts-tlwg-loma-otf fonts-unifont
+2026-12-01T07:21:39.3147570Z   fonts-wqy-zenhei xfonts-cyrillic xfonts-encodings xfonts-scalable
+2026-12-01T07:21:39.3153248Z   xfonts-utils
+2026-12-01T07:21:39.3153568Z The following packages will be upgraded:
+2026-12-01T07:21:39.3160851Z   libasound2-data libasound2t64
+2026-12-01T07:21:39.3367401Z 2 upgraded, 9 newly installed, 0 to remove and 45 not upgraded.
+2026-12-01T07:21:39.3368091Z Need to get 22.3 MB of archives.
+2026-12-01T07:21:39.3368726Z After this operation, 80.2 MB of additional disk space will be used.
+2026-12-01T07:21:39.3369460Z Get:1 file:/etc/apt/apt-mirrors.txt Mirrorlist [144 B]
+2026-12-01T07:21:39.3569283Z Get:2 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-ipafont-gothic all 00303-23ubuntu1 [3703 kB]
+2026-12-01T07:21:39.4464975Z Get:3 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 fonts-freefont-ttf all 20211204+svn4273-4build1 [5656 kB]
+2026-12-01T07:21:39.5894128Z Get:4 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-tlwg-loma-otf all 1:0.7.3-1build1 [106 kB]
+2026-12-01T07:21:39.5914317Z Get:5 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-unifont all 1:16.0.04-1build1 [3169 kB]
+2026-12-01T07:21:39.6721561Z Get:6 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 fonts-wqy-zenhei all 0.9.45-8build1 [7863 kB]
+2026-12-01T07:21:39.8400796Z Get:7 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libasound2t64 amd64 1.2.15.3-1ubuntu1.2 [418 kB]
+2026-12-01T07:21:39.8442424Z Get:8 http://azure.archive.ubuntu.com/ubuntu resolute-updates/main amd64v3 libasound2-data all 1.2.15.3-1ubuntu1.2 [19.7 kB]
+2026-12-01T07:21:39.8455257Z Get:9 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 xfonts-encodings all 1:1.0.5-0ubuntu3 [576 kB]
+2026-12-01T07:21:39.8514264Z Get:10 http://azure.archive.ubuntu.com/ubuntu resolute/main amd64v3 xfonts-utils amd64 1:7.7+7build1 [97.3 kB]
+2026-12-01T07:21:39.8531604Z Get:11 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 xfonts-cyrillic all 1:1.0.5+nmu1build1 [384 kB]
+2026-12-01T07:21:39.8575035Z Get:12 http://azure.archive.ubuntu.com/ubuntu resolute/universe amd64v3 xfonts-scalable all 1:1.0.3-1.3build1 [304 kB]
+2026-12-01T07:21:40.1998833Z Fetched 22.3 MB in 1s (41.6 MB/s)
+2026-12-01T07:21:40.2243991Z Selecting previously unselected package fonts-ipafont-gothic.
+2026-12-01T07:21:40.2568910Z (Reading database ... 
+2026-12-01T07:21:40.2569361Z (Reading database ... 5%
+2026-12-01T07:21:40.2569645Z (Reading database ... 10%
+2026-12-01T07:21:40.2569910Z (Reading database ... 15%
+2026-12-01T07:21:40.2570514Z (Reading database ... 20%
+2026-12-01T07:21:40.2570780Z (Reading database ... 25%
+2026-12-01T07:21:40.2571020Z (Reading database ... 30%
+2026-12-01T07:21:40.2571383Z (Reading database ... 35%
+2026-12-01T07:21:40.2572057Z (Reading database ... 40%
+2026-12-01T07:21:40.2572690Z (Reading database ... 45%
+2026-12-01T07:21:40.2573080Z (Reading database ... 50%
+2026-12-01T07:21:40.2893481Z (Reading database ... 55%
+2026-12-01T07:21:40.3318779Z (Reading database ... 60%
+2026-12-01T07:21:40.3823111Z (Reading database ... 65%
+2026-12-01T07:21:40.4173881Z (Reading database ... 70%
+2026-12-01T07:21:40.4739601Z (Reading database ... 75%
+2026-12-01T07:21:40.6070369Z (Reading database ... 80%
+2026-12-01T07:21:40.8099483Z (Reading database ... 85%
+2026-12-01T07:21:41.0325528Z (Reading database ... 90%
+2026-12-01T07:21:41.2143605Z (Reading database ... 95%
+2026-12-01T07:21:41.2143982Z (Reading database ... 100%
+2026-12-01T07:21:41.2144436Z (Reading database ... 214389 files and directories currently installed.)
+2026-12-01T07:21:41.2172042Z Preparing to unpack .../00-fonts-ipafont-gothic_00303-23ubuntu1_all.deb ...
+2026-12-01T07:21:41.2296269Z Unpacking fonts-ipafont-gothic (00303-23ubuntu1) ...
+2026-12-01T07:21:41.7429092Z Selecting previously unselected package fonts-freefont-ttf.
+2026-12-01T07:21:41.7568274Z Preparing to unpack .../01-fonts-freefont-ttf_20211204+svn4273-4build1_all.deb ...
+2026-12-01T07:21:41.7962077Z Unpacking fonts-freefont-ttf (20211204+svn4273-4build1) ...
+2026-12-01T07:21:42.1674530Z Selecting previously unselected package fonts-tlwg-loma-otf.
+2026-12-01T07:21:42.1813039Z Preparing to unpack .../02-fonts-tlwg-loma-otf_1%3a0.7.3-1build1_all.deb ...
+2026-12-01T07:21:42.1820976Z Unpacking fonts-tlwg-loma-otf (1:0.7.3-1build1) ...
+2026-12-01T07:21:42.2060043Z Selecting previously unselected package fonts-unifont.
+2026-12-01T07:21:42.2198828Z Preparing to unpack .../03-fonts-unifont_1%3a16.0.04-1build1_all.deb ...
+2026-12-01T07:21:42.2208063Z Unpacking fonts-unifont (1:16.0.04-1build1) ...
+2026-12-01T07:21:42.3297579Z Selecting previously unselected package fonts-wqy-zenhei.
+2026-12-01T07:21:42.3438553Z Preparing to unpack .../04-fonts-wqy-zenhei_0.9.45-8build1_all.deb ...
+2026-12-01T07:21:42.3583833Z Unpacking fonts-wqy-zenhei (0.9.45-8build1) ...
+2026-12-01T07:21:42.4663073Z Preparing to unpack .../05-libasound2t64_1.2.15.3-1ubuntu1.2_amd64v3.deb ...
+2026-12-01T07:21:42.4699901Z Unpacking libasound2t64:amd64 (1.2.15.3-1ubuntu1.2) over (1.2.15.3-1ubuntu1.1) ...
+2026-12-01T07:21:42.5254856Z Preparing to unpack .../06-libasound2-data_1.2.15.3-1ubuntu1.2_all.deb ...
+2026-12-01T07:21:42.5279098Z Unpacking libasound2-data (1.2.15.3-1ubuntu1.2) over (1.2.15.3-1ubuntu1.1) ...
+2026-12-01T07:21:42.5714473Z Selecting previously unselected package xfonts-encodings.
+2026-12-01T07:21:42.5852681Z Preparing to unpack .../07-xfonts-encodings_1%3a1.0.5-0ubuntu3_all.deb ...
+2026-12-01T07:21:42.5860567Z Unpacking xfonts-encodings (1:1.0.5-0ubuntu3) ...
+2026-12-01T07:21:42.6174691Z Selecting previously unselected package xfonts-utils.
+2026-12-01T07:21:42.6311692Z Preparing to unpack .../08-xfonts-utils_1%3a7.7+7build1_amd64v3.deb ...
+2026-12-01T07:21:42.6320280Z Unpacking xfonts-utils (1:7.7+7build1) ...
+2026-12-01T07:21:42.6723593Z Selecting previously unselected package xfonts-cyrillic.
+2026-12-01T07:21:42.6861567Z Preparing to unpack .../09-xfonts-cyrillic_1%3a1.0.5+nmu1build1_all.deb ...
+2026-12-01T07:21:42.6869250Z Unpacking xfonts-cyrillic (1:1.0.5+nmu1build1) ...
+2026-12-01T07:21:42.7221544Z Selecting previously unselected package xfonts-scalable.
+2026-12-01T07:21:42.7359915Z Preparing to unpack .../10-xfonts-scalable_1%3a1.0.3-1.3build1_all.deb ...
+2026-12-01T07:21:42.7368897Z Unpacking xfonts-scalable (1:1.0.3-1.3build1) ...
+2026-12-01T07:21:42.7857010Z Setting up fonts-wqy-zenhei (0.9.45-8build1) ...
+2026-12-01T07:21:42.8013209Z Setting up fonts-freefont-ttf (20211204+svn4273-4build1) ...
+2026-12-01T07:21:42.8041663Z Setting up libasound2-data (1.2.15.3-1ubuntu1.2) ...
+2026-12-01T07:21:42.8065422Z Setting up libasound2t64:amd64 (1.2.15.3-1ubuntu1.2) ...
+2026-12-01T07:21:42.8088473Z Setting up fonts-tlwg-loma-otf (1:0.7.3-1build1) ...
+2026-12-01T07:21:42.8110905Z Setting up xfonts-encodings (1:1.0.5-0ubuntu3) ...
+2026-12-01T07:21:42.8133629Z Setting up fonts-ipafont-gothic (00303-23ubuntu1) ...
+2026-12-01T07:21:42.8202660Z update-alternatives: using /usr/share/fonts/opentype/ipafont-gothic/ipag.ttf to provide /usr/share/fonts/truetype/fonts-japanese-gothic.ttf (fonts-japanese-gothic.ttf) in auto mode
+2026-12-01T07:21:42.8221204Z Setting up fonts-unifont (1:16.0.04-1build1) ...
+2026-12-01T07:21:42.8245840Z Setting up xfonts-utils (1:7.7+7build1) ...
+2026-12-01T07:21:42.8311452Z Setting up xfonts-cyrillic (1:1.0.5+nmu1build1) ...
+2026-12-01T07:21:42.9101219Z Setting up xfonts-scalable (1:1.0.3-1.3build1) ...
+2026-12-01T07:21:42.9533119Z Processing triggers for libc-bin (2.43-2ubuntu2.7) ...
+2026-12-01T07:21:42.9866088Z Processing triggers for man-db (2.13.1-1build1) ...
+2026-12-01T07:21:42.9890415Z Not building database; man-db/auto-update is not 'true'.
+2026-12-01T07:21:42.9904002Z Processing triggers for fontconfig (2.17.1-3ubuntu1) ...
+2026-12-01T07:21:43.7342087Z 
+2026-12-01T07:21:43.7342704Z Running kernel seems to be up-to-date.
+2026-12-01T07:21:43.7343149Z 
+2026-12-01T07:21:43.7343328Z Restarting services...
+2026-12-01T07:21:43.7439196Z 
+2026-12-01T07:21:43.7439661Z Service restarts being deferred:
+2026-12-01T07:21:43.7443355Z  systemctl restart hosted-compute-agent.service
+2026-12-01T07:21:43.7443786Z 
+2026-12-01T07:21:43.7444513Z No containers need to be restarted.
+2026-12-01T07:21:43.7444851Z 
+2026-12-01T07:21:43.7445416Z No user sessions are running outdated binaries.
+2026-12-01T07:21:43.7445798Z 
+2026-12-01T07:21:43.7446043Z No VM guests are running outdated hypervisor (qemu) binaries on this host.
+2026-12-01T07:21:44.7835704Z ##[group]Run python capture.py
+2026-12-01T07:21:44.7836056Z [36;1mpython capture.py[0m
+2026-12-01T07:21:44.7869288Z shell: /usr/bin/bash -e {0}
+2026-12-01T07:21:44.7869566Z env:
+2026-12-01T07:21:44.7869855Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-01T07:21:44.7870340Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-01T07:21:44.7870806Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-01T07:21:44.7871211Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-01T07:21:44.7871621Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-01T07:21:44.7872267Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-01T07:21:44.7875100Z   GITHUB_TOKEN: ***
+2026-12-01T07:21:44.7875336Z   MOL_SEDINTE: 
+2026-12-01T07:21:44.7875562Z ##[endgroup]
+2026-12-01T07:22:20.2241585Z de capturat: 4 sedinte {'8967': ['fara-pv', 'fara-hcl', '0 hcl < 29 phcl'], '8909': ['4 hcl < 5 phcl'], '8872': ['25 hcl < 30 phcl'], '8631': ['15 hcl < 16 phcl']}
+2026-12-01T07:22:20.2243425Z sedinta-8967-2026-11-26: 200 189754B sha256=bc4ee8a26f1b5a1e commit=ec5e511 motiv=['fara-pv', 'fara-hcl', '0 hcl < 29 phcl']
+2026-12-01T07:22:20.2244544Z sedinta-8909-2026-11-13: 200 171845B sha256=6b63df0bbd39fe8c commit=b71f4e7 motiv=['4 hcl < 5 phcl']
+2026-12-01T07:22:20.2245751Z sedinta-8872-2026-10-29: 200 229014B sha256=250afa60513634e4 commit=bd099c9 motiv=['25 hcl < 30 phcl']
+2026-12-01T07:22:20.2246589Z sedinta-8631-2026-07-30: 200 229693B sha256=b53dd522945ad9a5 commit=6470bcb motiv=['15 hcl < 16 phcl']
+2026-12-01T07:22:20.2247321Z lista-hotarari: 200 234536B sha256=f30acc80d9e04ff5 commit=6ff4551 motiv=['pagina']
+2026-12-01T07:22:20.2248021Z lista-dispozitii: 200 188937B sha256=93e2bfc2b4ff99fd commit=65004e9 motiv=['pagina']
+2026-12-01T07:22:20.3148064Z Post job cleanup.
+2026-12-01T07:22:20.4304059Z Cache hit occurred on the primary key playwright-chromium-Linux-fbcd700a3cfe0a11bb465c226b0f4d1de239634f2ae9d5f48e3fc17909fcff58, not saving cache.
+2026-12-01T07:22:20.4306034Z (node:3009) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-01T07:22:20.4307135Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-01T07:22:20.4430984Z Post job cleanup.
+2026-12-01T07:22:20.5700805Z Cache hit occurred on the primary key setup-python-Linux-x64-26.04-Ubuntu-python-3.12.16-pip-fbcd700a3cfe0a11bb465c226b0f4d1de239634f2ae9d5f48e3fc17909fcff58, not saving cache.
+2026-12-01T07:22:20.5702867Z (node:3017) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-01T07:22:20.5704125Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-01T07:22:20.5850168Z Post job cleanup.
+2026-12-01T07:22:20.6754059Z [command]/usr/bin/git version
+2026-12-01T07:22:20.6799437Z git version 2.56.1
+2026-12-01T07:22:20.6842092Z Temporarily overriding HOME='/home/runner/work/_temp/c67aa5e0-7a1e-47b8-9c8b-170cc08fc128' before making global git config changes
+2026-12-01T07:22:20.6843524Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-01T07:22:20.6847240Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mol-witness/mol-witness
+2026-12-01T07:22:20.6893094Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-01T07:22:20.6930939Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-01T07:22:20.7300476Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-01T07:22:20.7338879Z http.https://github.com/.extraheader
+2026-12-01T07:22:20.7393321Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-01T07:22:20.7412668Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-01T07:22:20.7772014Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-01T07:22:20.7834259Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-01T07:22:20.8357708Z Cleaning up orphan processes
+2026-12-01T07:22:20.8866742Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/cache@v4, actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

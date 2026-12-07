@@ -1,0 +1,76 @@
+{
+ "run_id": 47726571167,
+ "run_number": 150,
+ "run_attempt": 1,
+ "workflow": "MOL captures",
+ "workflow_path": ".github/workflows/captures.yml",
+ "event": "schedule",
+ "status": "completed",
+ "conclusion": "success",
+ "actor": "ilupu",
+ "head_branch": "main",
+ "head_sha": "e5431fd84040a7f7756ec22f1b55f85657c0608f",
+ "created_at": "2026-12-07T01:04:26Z",
+ "run_started_at": "2026-12-07T01:04:26Z",
+ "updated_at": "2026-12-07T01:04:32Z",
+ "html_url": "https://github.com/ilupu/mol-witness/actions/runs/47726571167",
+ "jobs": [
+  {
+   "id": 146326114102,
+   "name": "gate",
+   "run_attempt": 1,
+   "status": "completed",
+   "conclusion": "success",
+   "started_at": "2026-12-07T01:04:29Z",
+   "completed_at": "2026-12-07T01:04:31Z",
+   "runner_name": "GitHub Actions 1000004103",
+   "html_url": "https://github.com/ilupu/mol-witness/actions/runs/47726571167/job/146326114102",
+   "steps": [
+    {
+     "number": 1,
+     "name": "Set up job",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-07T01:04:30Z",
+     "completed_at": "2026-12-07T01:04:30Z"
+    },
+    {
+     "number": 2,
+     "name": "Run if [ \"schedule\" != \"schedule\" ]; then",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-07T01:04:30Z",
+     "completed_at": "2026-12-07T01:04:30Z"
+    },
+    {
+     "number": 3,
+     "name": "Complete job",
+     "status": "completed",
+     "conclusion": "success",
+     "started_at": "2026-12-07T01:04:30Z",
+     "completed_at": "2026-12-07T01:04:30Z"
+    }
+   ],
+   "log": "actions-logs/captures/2026-12/20261207T010426Z-47726571167.gate.log",
+   "log_sha256": "39cb43c6e7d019fc94d21e03bd6c86e0ac349a22c8d0ea110a06e2ae150e9d73",
+   "log_bytes": 2802
+  },
+  {
+   "id": 146326144396,
+   "name": "captures",
+   "run_attempt": 1,
+   "status": "completed",
+   "conclusion": "skipped",
+   "started_at": "2026-12-07T01:04:32Z",
+   "completed_at": "2026-12-07T01:04:31Z",
+   "runner_name": null,
+   "html_url": "https://github.com/ilupu/mol-witness/actions/runs/47726571167/job/146326144396",
+   "steps": [],
+   "log": null,
+   "log_error": "HTTP 404"
+  }
+ ],
+ "archived_at_utc": "2026-12-07T12:07:57.826973+00:00",
+ "archived_by_run_id": "47816708580",
+ "archived_by_run_url": "https://github.com/ilupu/mol-witness/actions/runs/47816708580"
+}

@@ -1,0 +1,43 @@
+{
+ "github_run_id": "48987665891",
+ "github_run_url": "https://github.com/ilupu/mol-witness/actions/runs/48987665891",
+ "started_at_utc": "2026-12-12T14:49:41.741577+00:00",
+ "mode": "recent",
+ "sedinte": {
+  "8758": {
+   "label": "sedinta",
+   "reasons": [
+    "always"
+   ]
+  },
+  "8779": {
+   "label": "sedinta",
+   "reasons": [
+    "always"
+   ]
+  },
+  "8781": {
+   "label": "sedinta",
+   "reasons": [
+    "always"
+   ]
+  }
+ },
+ "recorded": [
+  "data/lista-sedinte/20261212T144942Z.html",
+  "data/sedinta-8758-sedinta/hotarari/20261212T144948Z.html",
+  "data/sedinta-8758-sedinta/proiecte/20261212T144952Z.html",
+  "data/sedinta-8758-sedinta/prezenta/20261212T144956Z.html",
+  "data/sedinta-8779-sedinta/hotarari/20261212T145001Z.html",
+  "data/sedinta-8779-sedinta/proiecte/20261212T145004Z.html",
+  "data/sedinta-8779-sedinta/prezenta/20261212T145008Z.html",
+  "data/sedinta-8781-sedinta/hotarari/20261212T145012Z.html",
+  "data/sedinta-8781-sedinta/proiecte/20261212T145017Z.html",
+  "data/sedinta-8781-sedinta/prezenta/20261212T145020Z.html",
+  "data/registru-proiecte-2026/20261212T145024Z.html",
+  "data/registru-hotarari-2026/20261212T145028Z.html",
+  "data/registru-pv-2026/20261212T145032Z.html"
+ ],
+ "unchanged": [],
+ "finished_at_utc": "2026-12-12T14:50:36.567567+00:00"
+}

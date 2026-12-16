@@ -1,0 +1,30 @@
+{
+ "name": "registru-proiecte-2026",
+ "url": "https://miroslava.cityon.ro/api/services/app/RegistruMonitorulOficialLocal/IncarcaRegistruProiecte",
+ "request_body": {
+  "filter": "",
+  "deLaData": "",
+  "panaLaData": "",
+  "an": "2026",
+  "idCategorieDocument": 7,
+  "maxResultCount": 500,
+  "skipCount": 0
+ },
+ "fetched_at_utc": "2026-12-16T17:16:36.550914+00:00",
+ "http_status": 200,
+ "response_headers": {
+  "Content-Length": "243903",
+  "Content-Type": "application/json; charset=utf-8",
+  "Server": "Microsoft-IIS/10.0",
+  "X-Content-Type-Options": "nosniff",
+  "X-XSS-Protection": "1; mode=block",
+  "X-Frame-Options": "SAMEORIGIN",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+  "Date": "Wed, 16 Dec 2026 17:16:31 GMT",
+  "Connection": "close"
+ },
+ "sha256": "af601cb5f198bbcbacfb97885a8745f609be96e8734b91fe5043f5d458478085",
+ "bytes": 243903,
+ "github_run_id": "49856656011",
+ "github_run_url": "https://github.com/ilupu/mol-witness/actions/runs/49856656011"
+}

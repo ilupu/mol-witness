@@ -1,0 +1,28 @@
+{
+ "name": "lista-sedinte",
+ "url": "https://miroslava.cityon.ro/api/services/app/SedintaMol/IncarcaListaSedinteMol",
+ "request_body": {
+  "filter": "",
+  "deLaData": "",
+  "panaLaData": "",
+  "maxResultCount": 250,
+  "skipCount": 0
+ },
+ "fetched_at_utc": "2026-12-18T17:43:47.413470+00:00",
+ "http_status": 200,
+ "response_headers": {
+  "Content-Length": "42210",
+  "Content-Type": "application/json; charset=utf-8",
+  "Server": "Microsoft-IIS/10.0",
+  "X-Content-Type-Options": "nosniff",
+  "X-XSS-Protection": "1; mode=block",
+  "X-Frame-Options": "SAMEORIGIN",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+  "Date": "Fri, 18 Dec 2026 17:43:41 GMT",
+  "Connection": "close"
+ },
+ "sha256": "5d13485fb97d6805e7cea3a5cc10bbb70185702e0405ab6dbdec9492a0e76123",
+ "bytes": 42210,
+ "github_run_id": "50352470913",
+ "github_run_url": "https://github.com/ilupu/mol-witness/actions/runs/50352470913"
+}

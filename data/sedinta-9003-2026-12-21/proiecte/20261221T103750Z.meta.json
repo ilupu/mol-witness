@@ -1,0 +1,26 @@
+{
+ "name": "sedinta-9003-2026-12-21/proiecte",
+ "url": "https://miroslava.cityon.ro/api/services/app/ListaProiecteDeHotarare/ListaProiecteByIdSedinta",
+ "request_body": {
+  "idSedinta": "9003",
+  "maxResultCount": 100,
+  "skipCount": 0
+ },
+ "fetched_at_utc": "2026-12-21T10:37:50.434240+00:00",
+ "http_status": 200,
+ "response_headers": {
+  "Content-Length": "21611",
+  "Content-Type": "application/json; charset=utf-8",
+  "Server": "Microsoft-IIS/10.0",
+  "X-Content-Type-Options": "nosniff",
+  "X-XSS-Protection": "1; mode=block",
+  "X-Frame-Options": "SAMEORIGIN",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+  "Date": "Mon, 21 Dec 2026 10:37:46 GMT",
+  "Connection": "close"
+ },
+ "sha256": "331cd9f1d6ae1481b8baa0e6d337bed1fd6c6fc0909a79c38b73c576dbac4755",
+ "bytes": 21611,
+ "github_run_id": "50782014668",
+ "github_run_url": "https://github.com/ilupu/mol-witness/actions/runs/50782014668"
+}

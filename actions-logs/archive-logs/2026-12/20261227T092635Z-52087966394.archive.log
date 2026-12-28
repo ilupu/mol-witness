@@ -1,0 +1,168 @@
+﻿2026-12-27T09:26:42.5357374Z Current runner version: '2.338.2'
+2026-12-27T09:26:42.5376696Z ##[group]Runner Image Provisioner
+2026-12-27T09:26:42.5377422Z Hosted Compute Agent
+2026-12-27T09:26:42.5378283Z Version: 20261207.648
+2026-12-27T09:26:42.5378805Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-27T09:26:42.5379453Z Build Date: 2026-12-07T12:11:09Z
+2026-12-27T09:26:42.5380021Z Worker ID: {f02cd26a-c956-4492-9be7-ef6636cf6fe9}
+2026-12-27T09:26:42.5380590Z Region: eastus2
+2026-12-27T09:26:42.5381098Z Cloud: Azure
+2026-12-27T09:26:42.5381556Z ##[endgroup]
+2026-12-27T09:26:42.5382628Z ##[group]Operating System
+2026-12-27T09:26:42.5383200Z Ubuntu
+2026-12-27T09:26:42.5383662Z 26.04.1
+2026-12-27T09:26:42.5384149Z LTS
+2026-12-27T09:26:42.5384574Z ##[endgroup]
+2026-12-27T09:26:42.5385015Z ##[group]Runner Image
+2026-12-27T09:26:42.5385564Z Image: ubuntu-26.04
+2026-12-27T09:26:42.5386030Z Version: 20261214.36.1
+2026-12-27T09:26:42.5387124Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-27T09:26:42.5388426Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+2026-12-27T09:26:42.5389261Z ##[endgroup]
+2026-12-27T09:26:42.5390243Z ##[group]GITHUB_TOKEN Permissions
+2026-12-27T09:26:42.5392029Z Actions: read
+2026-12-27T09:26:42.5392528Z Contents: write
+2026-12-27T09:26:42.5393050Z Metadata: read
+2026-12-27T09:26:42.5393524Z ##[endgroup]
+2026-12-27T09:26:42.5395154Z Secret source: Actions
+2026-12-27T09:26:42.5396006Z Cache mode: write
+2026-12-27T09:26:42.5396868Z Prepare workflow directory
+2026-12-27T09:26:42.5666073Z Prepare all required actions
+2026-12-27T09:26:42.5721706Z Getting action download info
+2026-12-27T09:26:42.8519214Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+2026-12-27T09:26:42.9556953Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+2026-12-27T09:26:43.1235241Z Complete job name: archive
+2026-12-27T09:26:43.1891420Z ##[group]Run actions/checkout@v4
+2026-12-27T09:26:43.1892084Z with:
+2026-12-27T09:26:43.1892443Z   repository: ilupu/mol-witness
+2026-12-27T09:26:43.1895371Z   token: ***
+2026-12-27T09:26:43.1895725Z   ssh-strict: true
+2026-12-27T09:26:43.1896084Z   ssh-user: git
+2026-12-27T09:26:43.1896446Z   persist-credentials: true
+2026-12-27T09:26:43.1896841Z   clean: true
+2026-12-27T09:26:43.1897211Z   sparse-checkout-cone-mode: true
+2026-12-27T09:26:43.1897636Z   fetch-depth: 1
+2026-12-27T09:26:43.1898123Z   fetch-tags: false
+2026-12-27T09:26:43.1898498Z   show-progress: true
+2026-12-27T09:26:43.1898859Z   lfs: false
+2026-12-27T09:26:43.1899194Z   submodules: false
+2026-12-27T09:26:43.1899553Z   set-safe-directory: true
+2026-12-27T09:26:43.1899952Z   allow-unsafe-pr-checkout: false
+2026-12-27T09:26:43.1900514Z ##[endgroup]
+2026-12-27T09:26:43.2700396Z Syncing repository: ilupu/mol-witness
+2026-12-27T09:26:43.2701832Z ##[group]Getting Git version info
+2026-12-27T09:26:43.2702712Z Working directory is '/home/runner/work/mol-witness/mol-witness'
+2026-12-27T09:26:43.2704035Z [command]/usr/bin/git version
+2026-12-27T09:26:43.2717695Z git version 2.56.1
+2026-12-27T09:26:43.2732911Z ##[endgroup]
+2026-12-27T09:26:43.2748648Z Temporarily overriding HOME='/home/runner/work/_temp/3259b78e-37c0-49da-8988-91b028d7ee00' before making global git config changes
+2026-12-27T09:26:43.2749813Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-27T09:26:43.2754500Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mol-witness/mol-witness
+2026-12-27T09:26:43.2812990Z Deleting the contents of '/home/runner/work/mol-witness/mol-witness'
+2026-12-27T09:26:43.2839474Z ##[group]Initializing the repository
+2026-12-27T09:26:43.2840463Z [command]/usr/bin/git init /home/runner/work/mol-witness/mol-witness
+2026-12-27T09:26:43.2915794Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-27T09:26:43.2917054Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-27T09:26:43.2918795Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-27T09:26:43.2919781Z hint: call:
+2026-12-27T09:26:43.2920335Z hint:
+2026-12-27T09:26:43.2921054Z hint: 	git config --global init.defaultBranch <name>
+2026-12-27T09:26:43.2921964Z hint:
+2026-12-27T09:26:43.2922719Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-27T09:26:43.2923917Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-27T09:26:43.2924921Z hint:
+2026-12-27T09:26:43.2925445Z hint: 	git branch -m <name>
+2026-12-27T09:26:43.2926118Z hint:
+2026-12-27T09:26:43.2926903Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-27T09:26:43.2928412Z Initialized empty Git repository in /home/runner/work/mol-witness/mol-witness/.git/
+2026-12-27T09:26:43.2933343Z [command]/usr/bin/git remote add origin https://github.com/ilupu/mol-witness
+2026-12-27T09:26:43.3000006Z ##[endgroup]
+2026-12-27T09:26:43.3001082Z ##[group]Disabling automatic garbage collection
+2026-12-27T09:26:43.3002131Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-27T09:26:43.3020498Z ##[endgroup]
+2026-12-27T09:26:43.3021507Z ##[group]Setting up auth
+2026-12-27T09:26:43.3024941Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-27T09:26:43.3053425Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-27T09:26:43.3404788Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-27T09:26:43.3439120Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-27T09:26:43.3672181Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-27T09:26:43.3700039Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-27T09:26:43.3926368Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-27T09:26:43.3962828Z ##[endgroup]
+2026-12-27T09:26:43.3969745Z ##[group]Fetching the repository
+2026-12-27T09:26:43.3970981Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +135d7e7dd5ae1bfa314bcdd31bb5082316c868fa:refs/remotes/origin/main
+2026-12-27T09:26:50.2460571Z From https://github.com/ilupu/mol-witness
+2026-12-27T09:26:50.2462127Z  * [new ref]         135d7e7dd5ae1bfa314bcdd31bb5082316c868fa -> origin/main
+2026-12-27T09:26:50.2465077Z ##[endgroup]
+2026-12-27T09:26:50.2466127Z ##[group]Determining the checkout info
+2026-12-27T09:26:50.2467353Z ##[endgroup]
+2026-12-27T09:26:50.2471975Z [command]/usr/bin/git sparse-checkout disable
+2026-12-27T09:26:50.2516204Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-27T09:26:50.2542274Z ##[group]Checking out the ref
+2026-12-27T09:26:50.2546081Z [command]/usr/bin/git checkout --progress --force -B main refs/remotes/origin/main
+2026-12-27T09:26:50.9664435Z Switched to a new branch 'main'
+2026-12-27T09:26:50.9668499Z branch 'main' set up to track 'origin/main'.
+2026-12-27T09:26:50.9700297Z ##[endgroup]
+2026-12-27T09:26:50.9743018Z [command]/usr/bin/git log -1 --format=%H
+2026-12-27T09:26:50.9765538Z 135d7e7dd5ae1bfa314bcdd31bb5082316c868fa
+2026-12-27T09:26:50.9990522Z ##[group]Run actions/setup-python@v5
+2026-12-27T09:26:50.9990838Z with:
+2026-12-27T09:26:50.9991058Z   python-version: 3.12
+2026-12-27T09:26:50.9991288Z   check-latest: false
+2026-12-27T09:26:50.9993232Z   token: ***
+2026-12-27T09:26:50.9993459Z   update-environment: true
+2026-12-27T09:26:50.9993698Z   allow-prereleases: false
+2026-12-27T09:26:50.9994091Z   freethreaded: false
+2026-12-27T09:26:50.9994306Z ##[endgroup]
+2026-12-27T09:26:51.1024490Z ##[group]Installed versions
+2026-12-27T09:26:51.1142380Z (node:2114) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-27T09:26:51.1143165Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-27T09:26:51.1143729Z Successfully set up CPython (3.12.16)
+2026-12-27T09:26:51.1144418Z ##[endgroup]
+2026-12-27T09:26:51.1262946Z ##[group]Run python archive_logs.py
+2026-12-27T09:26:51.1263336Z [36;1mpython archive_logs.py[0m
+2026-12-27T09:26:51.1311297Z shell: /usr/bin/bash -e {0}
+2026-12-27T09:26:51.1311572Z env:
+2026-12-27T09:26:51.1311842Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-27T09:26:51.1312232Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+2026-12-27T09:26:51.1312617Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-27T09:26:51.1312958Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-27T09:26:51.1313326Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+2026-12-27T09:26:51.1313675Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+2026-12-27T09:26:51.1315764Z   GITHUB_TOKEN: ***
+2026-12-27T09:26:51.1315978Z   MOL_MAX_RUNS: 
+2026-12-27T09:26:51.1316185Z ##[endgroup]
+2026-12-27T09:27:16.0567693Z run 51949751823 job captures: log 404
+2026-12-27T09:27:19.3225674Z run 51958070958 job captures: log 404
+2026-12-27T09:27:25.6715901Z run 52012289749 job captures: log 404
+2026-12-27T09:27:32.4662577Z run 52019424993 job captures: log 404
+2026-12-27T09:27:38.9989440Z rulari terminate pe GitHub: 642, arhivate deja: 633, de arhivat: 9
+2026-12-27T09:27:38.9990233Z actions-log archive-logs 20261226T090423Z run=51925648595 success jobs=1 sha256=458df960a1f31929 commit=9aee120
+2026-12-27T09:27:38.9991084Z actions-log witness 20261226T100128Z run=51931782958 success jobs=1 sha256=1264e1873e701cba commit=89229d7
+2026-12-27T09:27:38.9991932Z actions-log captures 20261226T124631Z run=51949751823 success jobs=2 sha256=07d5bd1de4e08812 commit=f3dff64
+2026-12-27T09:27:38.9992876Z actions-log captures 20261226T140104Z run=51958070958 success jobs=2 sha256=c95ad611423be278 commit=dedd502
+2026-12-27T09:27:38.9993735Z actions-log witness 20261226T174035Z run=51984091648 success jobs=1 sha256=b4ff01ee8552b7a4 commit=c391c2f
+2026-12-27T09:27:38.9994581Z actions-log captures 20261226T213717Z run=52012289749 success jobs=2 sha256=2c3e1a6e11dae087 commit=1052bdc
+2026-12-27T09:27:38.9995405Z actions-log witness 20261226T215055Z run=52013852931 success jobs=1 sha256=639595e4567b16fe commit=75fd538
+2026-12-27T09:27:38.9996427Z actions-log captures 20261226T223920Z run=52019424993 success jobs=2 sha256=5b765b257b65d753 commit=d6030f7
+2026-12-27T09:27:38.9997256Z actions-log witness 20261227T054737Z run=52064787847 success jobs=1 sha256=f25c200b3ddfbc83 commit=b66b8bc
+2026-12-27T09:27:38.9997872Z arhivate acum: 9, ramase: 0
+2026-12-27T09:27:39.0195940Z Post job cleanup.
+2026-12-27T09:27:39.1154162Z (node:2144) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+2026-12-27T09:27:39.1154771Z (Use `node --trace-deprecation ...` to show where the warning was created)
+2026-12-27T09:27:39.1307317Z Post job cleanup.
+2026-12-27T09:27:39.2035089Z [command]/usr/bin/git version
+2026-12-27T09:27:39.2072531Z git version 2.56.1
+2026-12-27T09:27:39.2101752Z Temporarily overriding HOME='/home/runner/work/_temp/4dd72a85-19d3-43b3-aecf-49a2b053526f' before making global git config changes
+2026-12-27T09:27:39.2102817Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-27T09:27:39.2105749Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/mol-witness/mol-witness
+2026-12-27T09:27:39.2140222Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-27T09:27:39.2209239Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-27T09:27:39.2465500Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-27T09:27:39.2491693Z http.https://github.com/.extraheader
+2026-12-27T09:27:39.2501200Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+2026-12-27T09:27:39.2548408Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-27T09:27:39.2831311Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-27T09:27:39.2861781Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-27T09:27:39.3237512Z Cleaning up orphan processes
+2026-12-27T09:27:39.3572977Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/

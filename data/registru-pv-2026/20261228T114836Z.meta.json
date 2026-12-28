@@ -1,0 +1,30 @@
+{
+ "name": "registru-pv-2026",
+ "url": "https://miroslava.cityon.ro/api/services/app/RegistruMonitorulOficialLocal/IncarcaRegistruProceseVerbale",
+ "request_body": {
+  "filter": "",
+  "deLaData": "",
+  "panaLaData": "",
+  "an": "2026",
+  "idCategorieDocument": 6,
+  "maxResultCount": 500,
+  "skipCount": 0
+ },
+ "fetched_at_utc": "2026-12-28T11:48:36.184918+00:00",
+ "http_status": 200,
+ "response_headers": {
+  "Content-Length": "4162",
+  "Content-Type": "application/json; charset=utf-8",
+  "Server": "Microsoft-IIS/10.0",
+  "X-Content-Type-Options": "nosniff",
+  "X-XSS-Protection": "1; mode=block",
+  "X-Frame-Options": "SAMEORIGIN",
+  "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+  "Date": "Mon, 28 Dec 2026 11:48:32 GMT",
+  "Connection": "close"
+ },
+ "sha256": "9dfd31b8287f61618dba3a45ff353454fd03abf72d80ed30e6a8c30ab401a166",
+ "bytes": 4162,
+ "github_run_id": "52286241497",
+ "github_run_url": "https://github.com/ilupu/mol-witness/actions/runs/52286241497"
+}

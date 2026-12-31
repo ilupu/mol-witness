@@ -1,0 +1,47 @@
+﻿2026-12-30T13:58:21.5009575Z Current runner version: '2.338.2'
+2026-12-30T13:58:21.5026293Z ##[group]Runner Image Provisioner
+2026-12-30T13:58:21.5027052Z Hosted Compute Agent
+2026-12-30T13:58:21.5027463Z Version: 20261207.648
+2026-12-30T13:58:21.5027924Z Commit: 28fb6ac5947595b6550f32bd231881ac121b6eb5
+2026-12-30T13:58:21.5028440Z Build Date: 2026-12-07T12:11:09Z
+2026-12-30T13:58:21.5028915Z Worker ID: {0b5b96e8-5d87-4644-b93e-db0af2fed4f6}
+2026-12-30T13:58:21.5029438Z Region: us-west-2
+2026-12-30T13:58:21.5029841Z Cloud: AWS
+2026-12-30T13:58:21.5030221Z ##[endgroup]
+2026-12-30T13:58:21.5031417Z ##[group]Operating System
+2026-12-30T13:58:21.5031912Z Ubuntu
+2026-12-30T13:58:21.5032320Z 26.04.1
+2026-12-30T13:58:21.5032674Z LTS
+2026-12-30T13:58:21.5033034Z ##[endgroup]
+2026-12-30T13:58:21.5033419Z ##[group]Runner Image
+2026-12-30T13:58:21.5033832Z Image: ubuntu-26.04
+2026-12-30T13:58:21.5034231Z Version: 20261214.36.1
+2026-12-30T13:58:21.5035172Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261214.36/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-30T13:58:21.5036233Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261214.36
+2026-12-30T13:58:21.5036902Z ##[endgroup]
+2026-12-30T13:58:21.5037718Z ##[group]GITHUB_TOKEN Permissions
+2026-12-30T13:58:21.5039152Z Contents: write
+2026-12-30T13:58:21.5039570Z Metadata: read
+2026-12-30T13:58:21.5039955Z ##[endgroup]
+2026-12-30T13:58:21.5041620Z Secret source: Actions
+2026-12-30T13:58:21.5042369Z Cache mode: write
+2026-12-30T13:58:21.5042843Z Prepare workflow directory
+2026-12-30T13:58:21.5263468Z Prepare all required actions
+2026-12-30T13:58:21.5440017Z Complete job name: gate
+2026-12-30T13:58:21.6037408Z ##[group]Run if [ "schedule" != "schedule" ]; then
+2026-12-30T13:58:21.6038020Z [36;1mif [ "schedule" != "schedule" ]; then[0m
+2026-12-30T13:58:21.6038669Z [36;1m  echo "run=true" >> "$GITHUB_OUTPUT"; exit 0[0m
+2026-12-30T13:58:21.6039280Z [36;1mfi[0m
+2026-12-30T13:58:21.6039705Z [36;1mh=$(TZ=Europe/Bucharest date +%-H)[0m
+2026-12-30T13:58:21.6040273Z [36;1mecho "Ora locală (Europe/Bucharest): $h"[0m
+2026-12-30T13:58:21.6041093Z [36;1mif [ "$h" = "9" ] || [ "$h" = "21" ]; then[0m
+2026-12-30T13:58:21.6041647Z [36;1m  echo "run=true" >> "$GITHUB_OUTPUT"[0m
+2026-12-30T13:58:21.6042137Z [36;1melse[0m
+2026-12-30T13:58:21.6042586Z [36;1m  echo "run=false" >> "$GITHUB_OUTPUT"[0m
+2026-12-30T13:58:21.6043059Z [36;1mfi[0m
+2026-12-30T13:58:22.7490481Z shell: /usr/bin/bash -e {0}
+2026-12-30T13:58:22.7491687Z ##[endgroup]
+2026-12-30T13:58:22.8043533Z Ora locală (Europe/Bucharest): 15
+2026-12-30T13:58:22.8177455Z Evaluate and set job outputs
+2026-12-30T13:58:22.8185769Z Set output 'run'
+2026-12-30T13:58:22.8187378Z Cleaning up orphan processes
